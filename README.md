@@ -15,30 +15,29 @@ This analysis provided insights into which adjustments would likely lead to the 
 ## DATA VISUALIZATION AND INSIGHTS
 ![Dashboard](https://github.com/Temperance-Godwin/CONVERSION-FUNNEL-ANALYSIS/blob/main/Funnel%20Analysis%20(Light%20Mode).png)
 
-
 ## INSIGHTS
 
-The analysis and dashboard reveal valuable insights into user behavior across the conversion funnel. Notably: 
-- The biggest drop-off occurs between the Product and Cart stages, with many users abandoning their cart without completing the purchase.
-- Mobile users and those coming from organic traffic exhibit lower conversion rates compared to other sources and device types.
+The analysis highlights a 20.20% conversion rate across the user journey, with significant drop-offs between the Product and Cart stages (50%) and the Checkout and Purchase stages (10%). Users from Google and Email channels convert the best. A significant opportunity lies in improving mobile checkout and re-engaging cart abandoners.
+Key Insights:
+- 50% drop-off between Product and Cart.
+- Checkout: 10% drop-off before purchase.
+- Top-converting channels: Google (21.64%) and Email (20.06%).
+- Time spent on page doesn’t correlate with conversions.
+- High conversions in France and USA.
 
-## REVENUE IMPACT
+## RECOMMEDATION
 
-Increasing conversion rates by 1% at each stage could result in significant daily revenue increases (estimates to be determined via detailed analysis).
-
-## BUSINESS RECOMMENDATION
-
-1. Improve Product Page Copy and CTAs: Encourage users to add products to their cart by making the product descriptions more compelling and offering limited-time discounts.
-2. Optimize Mobile Checkout: Mobile users are dropping off at the checkout stage; improving mobile responsiveness and simplifying the checkout process could help.
-3. Re-engage Cart Abandoners: Send reminder emails/SMS to users who added items to their cart but did not purchase.
-4. Target Referral Sources: Adjust marketing strategies to focus on high-converting referral sources and optimize organic traffic flows.
+1. Product to Cart: Improve product page CTAs and add incentives (discounts, free shipping) and also use pop-ups or banners to encourage cart additions.
+2. Checkout Optimization: Simplify checkout, especially for mobile users (e.g., larger buttons, fewer steps) and offer guest checkout and save user details for easier future purchases.
+3. Email/SMS Re-engagement: Send cart abandonment reminders with personalized offers or discounts.
+4. Channel Focus: Invest more in Google Ads and Email for higher conversions.
+5. Geography Focus: Target marketing efforts towards France and USA for higher conversion rates.
 
 ## NEXT STEPS
-1. A/B Test: Test variations of the product page and checkout flow to increase the conversion rate at these key stages.
-2. Optimize Mobile Experience: Redesign mobile checkout pages for better usability.
-3. Monitor: Track the performance of email and SMS reminder campaigns, adjusting messaging as needed based on engagement metrics.
-4. Evaluate Changes: Post-implementation, measure the impact of the changes on overall conversion rates and revenue.
-
+1. A/B Test product pages and checkout flows.
+2. Implement email/SMS re-engagement for abandoned carts.
+3. Mobile optimization of checkout process.
+4. Monitor regional performance and adjust campaigns accordingly.
 ## CONCLUSION
 
 This project helps stakeholders understand where users drop off in the funnel and provides actionable recommendations for improving conversion rates. With the insights gathered from this analysis, the team can make informed product decisions that will directly impact revenue growth.
