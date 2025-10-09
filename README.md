@@ -13,6 +13,7 @@ E-commerce websites rely heavily on high conversion rates to drive revenue, and 
 This analysis provided insights into which adjustments would likely lead to the highest revenue impact.
 
 ## DATA VISUALIZATION AND INSIGHTS
+![Dashboard](https://github.com/Temperance-Godwin/CONVERSION-FUNNEL-ANALYSIS/blob/main/Funnel%20Analysis%20(Light%20Mode).png)
 
 
 ## INSIGHTS
