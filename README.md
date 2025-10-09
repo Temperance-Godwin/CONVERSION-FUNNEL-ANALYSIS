@@ -1,3 +1,11 @@
+## EXECUTIVE SUMMARY
+The conversion rate across key stages of the user journey on our website (from homepage visits to purchases) has been underperforming. To identify the root cause of user drop-offs and optimize our conversion funnel, I created a Power BI dashboard to track users through each stage of the funnel. The analysis revealed that significant user drop-offs occur between the Product and Cart stages, with direct users and social media sources showing lower conversion rates.
+
+I recommend several product adjustments to increase engagement and improve the overall conversion rate:
+- Improve product page call-to-actions
+- Optimize mobile checkout experience
+- Re-engage users via email and SMS reminders
+
 ## BUSINESS PROBLEM
 E-commerce websites rely heavily on high conversion rates to drive revenue, and users dropping off between key stages of the purchasing process presents a significant challenge. Stakeholders have noticed that the percentage of users who view a product but do not add it to the cart or complete the purchase is higher than expected. The goal is to understand where users are dropping off in the conversion funnel and make data-driven adjustments that encourage more users to complete their purchases.
 
