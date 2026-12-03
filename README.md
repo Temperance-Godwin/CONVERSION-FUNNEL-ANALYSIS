@@ -17,7 +17,7 @@ E-commerce websites rely heavily on high conversion rates to drive revenue, and 
 
 ## DATA VISUALIZATION AND INSIGHTS
 ![Dashboard](https://github.com/Temperance-Godwin/CONVERSION-FUNNEL-ANALYSIS/blob/main/Funnel%20Analysis%20(Light%20Mode).png)
-![Link to Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjU3ZDA1NzUtMjQ5Ni00NWNlLTk2ZDAtNGI1Mjk1ODllYmNhIiwidCI6Ijg0ZGZiOGY5LWYzMTItNDk1NC05ZTk5LWYzZjcxMTgzZDZmMSJ9)
+To interact with the dashboard, [click here](https://app.powerbi.com/view?r=eyJrIjoiMjU3ZDA1NzUtMjQ5Ni00NWNlLTk2ZDAtNGI1Mjk1ODllYmNhIiwidCI6Ijg0ZGZiOGY5LWYzMTItNDk1NC05ZTk5LWYzZjcxMTgzZDZmMSJ9)
 
 ## INSIGHTS
 The analysis highlights a 20.20% conversion rate across the user journey, with significant drop-offs between the Product and Cart stages (50%) and the Checkout and Purchase stages (10%). Users from Google and Email channels convert the best. A significant opportunity lies in improving mobile checkout and re-engaging cart abandoners.
